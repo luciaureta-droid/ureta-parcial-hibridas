@@ -1,0 +1,37 @@
+{
+  "name": "parcial-1-vet-lucia",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/luciaureta-droid/dwn4av#readme",
+  "bugs": {
+    "url": "https://github.com/luciaureta-droid/dwn4av/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/luciaureta-droid/dwn4av.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "main.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "nodemon main.js",
+    "dev": "nodemon --ignore data/*main.js",
+    "ajax": "nodemon ajax.js"
+  },
+  "keywords": [],
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  },
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "bcryptjs": "^3.0.3",
+    "cors": "^2.8.6",
+    "express": "^5.2.1",
+    "jsonwebtoken": "^9.0.3",
+    "mongodb": "^7.2.0",
+    "sharp": "^0.35.2",
+    "yup": "^1.7.1"
+  }
+}
